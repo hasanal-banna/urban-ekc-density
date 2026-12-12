@@ -1,0 +1,12 @@
+{
+  "title": "City CO2, income and density: replication code",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Al Banna, Hasan", "affiliation": "Policy Research Institute of Bangladesh; Southeast University"},
+    {"name": "Yeasmin, Sultana", "affiliation": "Southeast University"},
+    {"name": "Islam, Shajidul", "affiliation": "Independent researcher"}
+  ],
+  "description": "R code that builds a panel of 11,421 urban centres from the GHS Urban Centre Database R2024A (1990 to 2020) and reproduces the tables and figures of the article on city CO2, income and density. Input data are public and listed in the README.",
+  "keywords": ["environmental Kuznets curve", "urban density", "CO2 emissions", "GHS Urban Centre Database"]
+}
